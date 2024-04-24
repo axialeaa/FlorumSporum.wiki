@@ -1,6 +1,3 @@
-<strong>Florum Sporum</strong> modifies a lot of the spore blossom's behavior, so I've taken the liberty of collecting its features here on this page for easy reference. Enjoy!
-***
-
 ### Growth and Fertilization
 Spore blossoms can be found in lush caves at any 1 of 4 growth stages, indicated by their size and how open their petals are. Spore blossoms that are resting on moss blocks have a 10% chance of progressing to the next stage every time they receive a randomTick, and fertilizing them with bone meal increases one stage instantly. They will now only generate underneath moss blocks in order to naturally satisfy each of their growth requirements.
 
