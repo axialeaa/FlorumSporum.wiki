@@ -4,7 +4,7 @@ Spore blossoms can be found in lush caves at any 1 of 4 growth stages, indicated
 Fertilizing the final growth stage causes a duplicate spore blossom to drop as an item, similarly to tall flowers and pink petals. This makes them renewable.
 
 ![](https://github.com/axialeaa/FlorumSporum/assets/116074698/662fd4ce-5b93-4838-bba2-ea0b6c3e469d)
-> A juvenile spore blossom resting on the ceiling of a lush cave.
+> An age 2 spore blossom resting on the ceiling of a lush cave.
 
 Fertilizing the final growth stage causes a duplicate spore blossom to drop as an item, similarly to tall flowers and pink petals. This makes them renewable.
 
@@ -14,8 +14,8 @@ A spore blossom's growth stage is determined by its `age` integer blockstate pro
 ### Touch Sensitivity
 When any living entity collides with a spore blossom, it will cower by closing its petals. It will not open again until the entity leaves, by which point it will slowly unfurl and return to emitting spores.
 
-![](https://github.com/axialeaa/FlorumSporum/assets/116074698/c0d92716-5807-41b2-b32c-c9262e8be523)
-> A "recoiled" fully-grown spore blossom.
+![](https://github.com/axialeaa/FlorumSporum/assets/116074698/a1f94313-27de-415a-acde-2c7d0b4e519b)
+> A "recoiled" age 1 spore blossom.
 
 Spore blossom buds (`age=0`) are always closed and therefore won't react to entity collisions.
 
