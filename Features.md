@@ -3,8 +3,8 @@ Spore blossoms can be found in lush caves at any 1 of 4 growth stages, indicated
 
 Fertilizing the final growth stage causes a duplicate spore blossom to drop as an item, similarly to tall flowers and pink petals. This makes them renewable.
 
-![](https://github.com/axialeaa/FlorumSporum/assets/116074698/662fd4ce-5b93-4838-bba2-ea0b6c3e469d)
-> A natural age 2 spore blossom resting on the ceiling of a lush cave.
+![twinsies](https://github.com/user-attachments/assets/868ddf9d-47ac-4675-8b7f-0353e2acbec3)
+> Natural age 0 and age 2 spore blossoms resting on the ceiling of a lush cave.
 
 Fertilizing the final growth stage causes a duplicate spore blossom to drop as an item, similarly to tall flowers and pink petals. This makes them renewable.
 
