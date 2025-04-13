@@ -1,7 +1,7 @@
 ### Growth and Fertilization
-Spore blossoms can be found in lush caves at any 1 of 4 growth stages, indicated by their size and how open their petals are. Spore blossoms that are resting on moss blocks have a 10% chance of progressing to the next stage every time they receive a randomTick, and fertilizing them with bone meal increases one stage instantly. They will now only generate underneath moss blocks in order to naturally satisfy each of their growth requirements.
+Spore blossoms can be found in lush caves at any 1 of 4 growth stages, indicated by their size and how open their petals are. Spore blossoms that are resting on moss blocks have a 10% chance of progressing to the next stage every time they receive a random tick, and fertilizing them with bone meal increases one stage instantly.
 
-Fertilizing the final growth stage causes a duplicate spore blossom to drop as an item, similarly to tall flowers and pink petals. This makes them renewable.
+Fertilizing the final growth stage causes a juvenile spore blossom to drop as an item, similarly to tall flowers and pink petals. This makes them renewable.
 
 ![twinsies](https://github.com/user-attachments/assets/868ddf9d-47ac-4675-8b7f-0353e2acbec3)
 > Natural age 0 and age 2 spore blossoms resting on the ceiling of a lush cave.
@@ -12,7 +12,7 @@ A spore blossom's growth stage is determined by its `age` integer blockstate pro
 ***
 
 ### Touch Sensitivity
-When any living entity collides with a spore blossom, it will cower by closing its petals. It will not open again until the entity leaves, by which point it will slowly unfurl and return to emitting spores.
+When any living entity collides with a spore blossom, it will "recoil" by closing its petals. It will not open again until the entity leaves, by which point it will slowly "unfurl" and return to emitting spores.
 
 ![](https://github.com/axialeaa/FlorumSporum/assets/116074698/a1f94313-27de-415a-acde-2c7d0b4e519b)
 > A "recoiled" age 1 spore blossom.
@@ -36,9 +36,9 @@ Spore blossoms can now be placed on all 6 faces of a cube. Their bases will alwa
 ![](https://github.com/axialeaa/FlorumSporum/assets/116074698/5012c1b0-2966-426e-b4e3-237f43514374)
 > 4 fully-grown spore blossoms placed in different orientations.
 
-The facing direction is determined by the `facing` blockstate property, which has the normal 6 values of any other directional block: `up`, `down`, `north`, `east`, `south` and `west`.
+The facing direction is determined by the `facing` block state property, which has the normal 6 values of any other directional block: `up`, `down`, `north`, `east`, `south` and `west`.
 
-Spore blossoms will now only drop as an item when broken at the final growth stage. This incentivizes strategy when looking to harvest them, as it's no longer as easy as picking up the first one noticed.
+Spore blossoms retain their growth stage when picked up, and will show it in the item tooltip. Spore blossom items are only able to stack with others with the same growth stage.
 ***
 
 ### Visuals
